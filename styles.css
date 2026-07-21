@@ -1,0 +1,32 @@
+body{
+    background-color: rgba(216, 10, 10, 0.925);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+}
+li{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serifS;
+    color: black;
+}
+.water{
+    color: black;
+    border: dotted;
+    background-color:rgba(255, 208, 0, 0.962);
+    justify-items: center;
+}
+.cap{
+    text-align: center;
+}
+.div{
+    border: solid yellow;
+}
+.class{
+    color: yellow;
+}
+#nameit{
+    color: yellow;
+    text-align: center;
+    border: dashed;
+
+}
+#haha{
+    color: yellow;
+}
